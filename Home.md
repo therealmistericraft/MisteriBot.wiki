@@ -11,7 +11,7 @@ Many Thanks!
 ---
 
 ## Other Wiki Pages
-* [Commands: The most important wiki page. Check, what a command does or find the right one.](https://github.com/therealmistericraft/MisteriBot/wiki/Commands#Miscellaneous)
+* [Commands: The most important wiki page. Check, what a command does or find the right one.](https://github.com/therealmistericraft/MisteriBot/wiki/Commands)
 * References: Find out what Python librarys and sources MisteriBot uses.
 * Status: Actual development status and next steps
 
