@@ -2,7 +2,7 @@
 * [Commands](https://github.com/therealmistericraft/MisteriBot/wiki/Commands)
     * [User Commands](https://github.com/therealmistericraft/MisteriBot/wiki/Commands#user-commands)
         * [Miscellaneous](https://github.com/therealmistericraft/MisteriBot/wiki/Commands#Miscellaneous)
-    * [Moderator Commands](https://github.com/therealmistericraft/MisteriBot/wiki/Commands#moderator-commands)
+    * [Moderator Commands](https://github.com/therealmistericraft/MisteriBot/wiki/Commands#moderator-only-commands)
 * [References](https://github.com/therealmistericraft/MisteriBot/wiki/References)
     * [Used Librarys](https://github.com/therealmistericraft/MisteriBot/wiki/References#used-librarys)
     * [Used Tutorials](https://github.com/therealmistericraft/MisteriBot/wiki/References#used-tutorials)
