@@ -1,3 +1,5 @@
+<img src="https://github.com/therealmistericraft/MisteriBot/blob/master/images/MisteriBot-icon.png" alt="MisteriBot Icon" width="150"/>
+
 # MisteriBot Wiki
 
 The MisteriBot is a multi-purpose [Discord](https://www.discord.com) bot, written in [Python](https://www.python.org/) with [discord.py](https://discordpy.readthedocs.io/en/latest/) by Jan Bruske, known as MisteriCraft / therealmistericraft. It was originally designed to add missing features from [YAGPDB](https://www.yagpdb.xyz) or [Mee6](https://www.mee6.xyz) on [his own Discord Server](https://discord.gg/KVbdvK8), but starting with V5.0 it has most features from it, but they are more enhanced or work otherwise, so every user can decide which bot he wants to use.
