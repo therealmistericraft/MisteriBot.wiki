@@ -22,6 +22,7 @@ Many Thanks!
 ## Links to the developer:
 | Platform | Link |
 | ----------- | ----------- |
+| Twitter (Main Social Media) | http://bit.ly/MisteriTwitter |
 | YouTube | http://bit.ly/MisteriYouTube |
 | Instagram | http://bit.ly/MisteriInsta |
 | Flickr | http://bit.ly/MisteriFlickr |
