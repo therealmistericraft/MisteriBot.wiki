@@ -7,7 +7,7 @@ Right now, the bot does not work on other servers, be it the language or the fun
 
 ### Translators needed!
 This bot should be avaiable to everyone. Do you want to help translate the messages the bot sends?
-Please clone the master branch or the newest snapshot branch, copy the file ``english.txt``, rename it to your language and edit it.
+Please clone the master branch or the newest snapshot branch, copy the file ``english.json``, rename it to your language and edit it.
 Many Thanks!
 
 ---
