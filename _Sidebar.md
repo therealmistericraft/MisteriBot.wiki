@@ -10,5 +10,3 @@
 * [Status](https://github.com/therealmistericraft/MisteriBot/wiki/Status)
     * [Bot Status](https://github.com/therealmistericraft/MisteriBot/wiki/Status#bot-status)
     * [Development Status](https://github.com/therealmistericraft/MisteriBot/wiki/Status#development-status)
-        * [V5.0](https://github.com/therealmistericraft/MisteriBot/wiki/Status#v50)
-        * [V5.1](https://github.com/therealmistericraft/MisteriBot/wiki/Status#v51)
