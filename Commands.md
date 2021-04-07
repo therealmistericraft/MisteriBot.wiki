@@ -7,4 +7,5 @@ For example, ``*help`` would, if it is the default prefix, show an overview over
 | Command | Description |
 | --- | --- |
 | help | Shows an embed with all commands you can find here too. React to the arrow-emojis to go to the next/previous page. |
+| test | Test for GitHub Wiki. Does nothing. |
 ## Moderator-only Commands
