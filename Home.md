@@ -6,7 +6,7 @@ The MisteriBot is a multi-purpose [Discord](https://www.discord.com) bot, writte
 Right now, the bot does not work on other servers, be it the language or the functions. **With** ``V5.0`` **support for other servers gets implemented!**
 
 ### Translators needed!
-This bot should be avaiable to everyone. Do you want to help translate the messages the bot sends?
+This bot should be available to everyone. Do you want to help translate the messages the bot sends?
 Please clone the master branch or the newest snapshot branch, copy the file ``english.json``, rename it to your language and edit it.
 Many Thanks!
 
